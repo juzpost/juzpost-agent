@@ -168,6 +168,15 @@ In JuzPost, go to Settings, Connections and revoke the connection. To remove the
 **I'm moving from another scheduler. What changes?**
 If you've used Buffer, Hootsuite or Later, the calendar and queue will feel familiar. JuzPost adds Claude and a CLI on the same account.
 
+## Guides
+
+- [All AI apps that work with JuzPost](https://www.juzpost.com/agents)
+- [Claude](https://www.juzpost.com/agents/claude): add the connector at claude.ai, Desktop or mobile, then ask
+- [Claude Code](https://www.juzpost.com/agents/claude-code): one install command in the terminal
+- [Claude Cowork](https://www.juzpost.com/agents/claude-cowork): hand over a bigger job, like a week of posts
+- Per-platform limits and setup: [YouTube](https://www.juzpost.com/platforms/youtube) · [TikTok](https://www.juzpost.com/platforms/tiktok) · [Instagram](https://www.juzpost.com/platforms/instagram) · [X](https://www.juzpost.com/platforms/x) · [Facebook](https://www.juzpost.com/platforms/facebook) · [LinkedIn](https://www.juzpost.com/platforms/linkedin) · [Pinterest](https://www.juzpost.com/platforms/pinterest) · [Threads](https://www.juzpost.com/platforms/threads) · [Bluesky](https://www.juzpost.com/platforms/bluesky) · [Tumblr](https://www.juzpost.com/platforms/tumblr) · [WordPress](https://www.juzpost.com/platforms/wordpress)
+- [Free caption counters, font generators and media checkers](https://www.juzpost.com/tools)
+
 ## Links
 
 - Website: [juzpost.com](https://www.juzpost.com)
