@@ -19,7 +19,7 @@ If the JuzPost tools are missing or signed out, follow the `setup` skill first. 
    - Media, if the type needs it.
    - The time, read in the workspace timezone, or "now".
 4. **Check the fit.** For captions, titles or media near a limit, call `get_platform_limits` for the platforms involved.
-5. **Platform choices.** A Pinterest account needs a board: call `list_options` with `req_type` `list_board`, ask which one, and pass it as `pinterest` keyed by account id with `board_id`. For a WordPress post type other than a blog post, use `list_post_type`. For Bluesky images or video, ask for alt text for each file and whether a content warning is needed (`bluesky`: `alt_text`, `labels`).
+5. **Platform choices.** For Bluesky images or video, ask for alt text for each file and whether a content warning is needed (`bluesky`: `alt_text`, `labels`).
 6. **Attach media.**
    - A file the user attached in chat or has on their device, on claude.ai, Claude Desktop or the mobile app: `upload_file`. It shows an upload card where the user picks the files; you cannot read their attachment yourself, so never pass its path anywhere. When the card says Uploaded and the user sends a message, the `media_key` of each file is in your context.
    - A public link: `upload_media` with `url`, keep the `media_key`. A public link can also go straight into `media_urls`.
@@ -30,7 +30,7 @@ If the JuzPost tools are missing or signed out, follow the `setup` skill first. 
    - Different text per account: `account_overrides` keyed by account id (`title`, `description`, `hashtags`); one text for every account of a platform: `channel_overrides` keyed by platform id.
    - Different media or cover per account: `media_by_account`, `cover_by_account`.
    - Different time per account: `publish_at_overrides` keyed by account id.
-   - Platform settings: `tiktok`, `pinterest`, `facebook`, `bluesky`, `wordpress`, each keyed by account id.
+   - Platform settings: every platform's settings are in `schedule_post`'s schema, keyed by account. Read each field's description (required / account default / optional). Ask the user only for required ones; leave account defaults alone unless asked. Use `list_options` for Pinterest boards, WordPress post types, TikTok locations and TikTok music.
    - All of these go inside each item.
 9. **Report.** The result has one row per post with its `post_id`, `preview_url` and time, and its text is a table with columns #, Accounts, Publishes and Preview. Show that table to the user as it is. Otherwise refer to a post by its caption or title and to accounts by platform and username, not by id.
 

@@ -4,6 +4,7 @@
 
 - `schedule_post` takes `{ posts: [...] }`: several posts in one call, each item with its own `idempotency_key`, so a resend never makes duplicates. Any problem with a new post refuses the whole call before anything is written. The reply is a table (#, Accounts, Publishes, Preview) with a preview link per post, which the skills show as is. A saved draft is scheduled with one item holding its `post_id` and the time.
 - The connector limit is 100 posts per hour, counted per call. ChatGPT plugin 1.1.0.
+- Platform settings come from `schedule_post`'s schema: the skills read each field's description, ask only for required fields, leave account defaults alone, and use `list_options` for Pinterest boards, WordPress post types, TikTok locations and music.
 
 ## 0.4.3 (2026-11-16)
 

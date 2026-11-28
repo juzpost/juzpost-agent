@@ -31,4 +31,4 @@ The user's explicit instructions take priority over this skill. Never schedule, 
 
 - One post per `create_post` call.
 - A workspace can create 100 posts per hour through a connector, counted per call: a call is refused only when the workspace already made 100 connector posts in the last hour, so a list of any length goes through below that.
-- Platform settings that need a choice (a Pinterest board, a WordPress post type) come from `list_options`.
+- Platform settings: every platform's settings are in `schedule_post`'s schema, keyed by account. Read each field's description (required / account default / optional). Ask the user only for required ones; leave account defaults alone unless asked. Use `list_options` for Pinterest boards, WordPress post types, TikTok locations and TikTok music.
