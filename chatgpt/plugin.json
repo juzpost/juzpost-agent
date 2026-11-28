@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "juzpost",
-  "version": "1.0.6",
+  "version": "1.1.0",
   "description": "Schedule and publish social media posts to YouTube, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr and WordPress with JuzPost.",
   "author": {
     "name": "InLads LLC",
@@ -102,7 +102,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Scheduling follows the permission model: drafts are created with their accounts and settings, then scheduled with only the post and the time; changing an existing post needs the edit permission."
+        "release_notes": "schedule_post takes a list of posts: several drafts are scheduled in one call, and the reply is a table of times and preview links. The connector limit is 100 posts per hour, counted per call."
       }
     }
   }
