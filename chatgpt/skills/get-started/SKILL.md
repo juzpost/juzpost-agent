@@ -29,6 +29,6 @@ JuzPost is a social media scheduler for YouTube, Instagram, Facebook, TikTok, X,
 | A sign-in page opens again | The connection expired or was revoked | Sign in again; nothing is lost |
 | "needs the … plan or higher" | This workspace's plan does not include the action | Pass the message on as it is, or check `list_workspaces` for a workspace that allows it |
 | "no longer a member" | The user was removed from the workspace | Use `list_workspaces`, then `switch_workspace` |
-| A rate limit message about posts in the last hour | A workspace can create 30 posts per hour through a connector | Wait for the hour to pass |
+| A rate limit message about posts in the last hour | The workspace already made 100 posts through a connector in the last hour (counted per call, not per post in a list) | Wait for the hour to pass |
 
 Support: support@juzpost.com or https://www.juzpost.com/support
