@@ -1,6 +1,6 @@
 # JuzPost for AI agents: social media scheduler with MCP and CLI
 
-**JuzPost is a free social media scheduler for YouTube, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr and WordPress.** This repository connects it to ChatGPT, Claude Code, Claude Cowork, Cursor, Gemini CLI, Qwen Code, Grok Build, OpenClaw, DeepSeek Harness and any other agent that speaks MCP, so you can draft, schedule and publish posts by asking your agent. Every paid plan includes full access from Claude plus the [JuzPost CLI](https://github.com/juzpost/juzpost-cli).
+**JuzPost is a social media scheduler for YouTube, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr and WordPress.** This repository connects it to ChatGPT, Claude Code, Claude Cowork, Cursor, Gemini CLI, Qwen Code, Grok Build, OpenClaw, DeepSeek Harness and any other agent that speaks MCP, so you can draft, schedule and publish posts by asking your agent. Every plan includes full access from Claude plus the [JuzPost CLI](https://github.com/juzpost/juzpost-cli).
 
 One upload, every platform, and a clear report of what went out.
 
@@ -117,18 +117,19 @@ YouTube (including Shorts), Instagram, Facebook Pages, TikTok, X (Twitter), Link
 
 See the [pricing page](https://www.juzpost.com/pricing) for prices and current details.
 
-| | Free | Solo | Growth | Pro |
-|---|---|---|---|---|
-| Social accounts | 2 | 5 | 15 | 50 |
-| Workspaces | 1 | 1 | 2 | 5 |
-| Team members | | | Up to 50 | Up to 50 |
-| Posts | 15 queued at a time | Unlimited | Unlimited | Unlimited |
-| Schedule ahead | 30 days | 180 days | 180 days | 180 days |
-| Networks | All except X | All 9 | All 9 | All 9 |
-| Claude and AI agents (MCP) | | Yes: upload, draft, schedule, publish | Yes | Yes |
-| REST API and command line (CLI) | | Yes | Yes | Yes |
+| | Solo | Growth | Pro |
+|---|---|---|---|
+| Price | $19/month | $29/month | $69/month |
+| Social accounts | 15 | 30 | 60 |
+| Workspaces | 1 | 2 | 5 |
+| Team members | | Up to 50 | Up to 50 |
+| Posts | Unlimited | Unlimited | Unlimited |
+| Schedule ahead | 180 days | 180 days | 180 days |
+| Networks | All | All | All |
+| Claude and AI agents (MCP) | Yes: upload, draft, schedule, publish | Yes | Yes |
+| REST API and command line (CLI) | Yes | Yes | Yes |
 
-Paid plans include a 7-day free trial.
+Every plan starts with a 7-day free trial.
 
 ## How it works
 
@@ -141,7 +142,7 @@ Full tool reference: [api.juzpost.com/docs](https://api.juzpost.com/docs).
 
 ## From the terminal
 
-[juzpost-cli](https://github.com/juzpost/juzpost-cli) schedules and posts from your shell, cron jobs or CI, using the same JuzPost account. It works on every paid plan.
+[juzpost-cli](https://github.com/juzpost/juzpost-cli) schedules and posts from your shell, cron jobs or CI, using the same JuzPost account. It works on every plan.
 
 ```bash
 npm install -g juzpost-cli
@@ -150,11 +151,11 @@ juzpost auth login
 
 ## FAQ
 
-**Is JuzPost free?**
-Yes. The Free plan schedules posts to 2 accounts on every network except X, and it is never charged. Using JuzPost from Claude or other AI agents starts with Solo.
+**Can I try JuzPost before paying?**
+Yes. Every plan starts with a 7-day free trial, with full access from Claude and other AI agents. After the trial, plans start at $19/month for Solo.
 
 **Which plan do I need to post from an agent?**
-Any paid plan: Solo, Growth or Pro. Each one lets the agent upload media, create drafts, schedule and publish.
+Any plan: Solo, Growth or Pro. Each one lets the agent upload media, create drafts, schedule and publish.
 
 **Does Claude publish without asking?**
 The plugin's skills tell Claude to show you the post, accounts and time and to wait for your confirmation. Claude also asks your permission before running tools that publish or schedule.
